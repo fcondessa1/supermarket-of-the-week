@@ -37,7 +37,7 @@ item,product_id,name,url,decision
 ^granola,8014496,granola frutos vermelhos salutem,https://www.continente.pt/produto/granola-frutos-vermelhos-salutem-8014496.html,accepted
 ^granola,8014736,granola integral sementes e frutos secos salutem,https://www.continente.pt/produto/granola-integral-sementes-e-frutos-secos-salutem-8014736.html,accepted
 ^granola,5895715,granola krunchy de avela  e chocolate negro barnhouse,https://www.continente.pt/produto/granola-krunchy-de-avela--e-chocolate-negro-barnhouse-5895715.html,accepted
-^granola,7844710,granola laranje chocolate e amendoim energy simple,https://www.continente.pt/produto/granola-laranje-chocolate-e-amendoim-energy-simple-7844710.html,unavailable
+^granola,7844710,granola laranje chocolate e amendoim energy simple,https://www.continente.pt/produto/granola-laranje-chocolate-e-amendoim-energy-simple-7844710.html,accepted
 ^granola,8961975,granola nutty com sementes e cajus nolita,https://www.continente.pt/produto/granola-nutty-com-sementes-e-cajus-nolita-8961975.html,accepted
 ^granola,7394720,granola original sem gluten cem porcento,https://www.continente.pt/produto/granola-original-sem-gluten-cem-porcento-7394720.html,accepted
 ^granola,7394711,granola proteica cem porcento,https://www.continente.pt/produto/granola-proteica-cem-porcento-7394711.html,accepted
@@ -69,14 +69,14 @@ arroz basmati,3040677,arroz basmati cacarola,https://www.continente.pt/produto/a
 arroz basmati,7406680,arroz basmati cigala,https://www.continente.pt/produto/arroz-basmati-cigala-7406680.html,accepted
 arroz basmati,4949515,arroz basmati continente,https://www.continente.pt/produto/arroz-basmati-continente-4949515.html,accepted
 arroz basmati,2232813,arroz basmati extra longo cacarola,https://www.continente.pt/produto/arroz-basmati-extra-longo-cacarola-2232813.html,accepted
-arroz basmati,8984719,arroz basmati extra longo daawat,https://www.continente.pt/produto/arroz-basmati-extra-longo-daawat-8984719.html,unavailable
+arroz basmati,8984719,arroz basmati extra longo daawat,https://www.continente.pt/produto/arroz-basmati-extra-longo-daawat-8984719.html,accepted
 arroz basmati,7731772,arroz basmati himalaias origens bio,https://www.continente.pt/produto/arroz-basmati-himalaias-origens-bio-7731772.html,accepted
 arroz basmati,6368465,arroz basmati integral continente equilibrio,https://www.continente.pt/produto/arroz-basmati-integral-continente-equilibrio-6368465.html,accepted
 arroz basmati,6866580,arroz basmati longo continente bio,https://www.continente.pt/produto/arroz-basmati-longo-continente-bio-6866580.html,accepted
 arroz basmati,7994153,arroz basmati oriente,https://www.continente.pt/produto/arroz-basmati-oriente-7994153.html,accepted
 arroz basmati,2605008,arroz basmati oriente,https://www.continente.pt/produto/arroz-basmati-oriente-2605008.html,accepted
 arroz basmati,8394456,arroz basmati oriente,https://www.continente.pt/produto/arroz-basmati-oriente-8394456.html,accepted
-arroz basmati,8984720,arroz basmati original daawat,https://www.continente.pt/produto/arroz-basmati-original-daawat-8984720.html,unavailable
+arroz basmati,8984720,arroz basmati original daawat,https://www.continente.pt/produto/arroz-basmati-original-daawat-8984720.html,accepted
 arroz basmati,8488866,arroz basmati pack poupanca continente,https://www.continente.pt/produto/arroz-basmati-pack-poupanca-continente-8488866.html,accepted
 arroz basmati,8186669,arroz basmati premium cacarola,https://www.continente.pt/produto/arroz-basmati-premium-cacarola-8186669.html,accepted
 arroz basmati,8118613,arroz basmati premium cacarola,https://www.continente.pt/produto/arroz-basmati-premium-cacarola-8118613.html,accepted
@@ -106,8 +106,8 @@ atum ao natural,5809344,filete de atum natural tenorio,https://www.continente.pt
 batata doce,2076703,batata doce continente,https://www.continente.pt/produto/batata-doce-continente-2076703.html,accepted
 leite meio gordo sem lactose,8163556,leite meio gordo sem lactose agros,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-agros-8163556.html,accepted
 leite meio gordo sem lactose,4422019,leite meio gordo sem lactose mimosa,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-mimosa-4422019.html,accepted
-leite meio gordo sem lactose,7266935,leite meio gordo sem lactose nova acores,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-nova-acores-7266935.html,unavailable
-leite meio gordo sem lactose,7091309,leite meio gordo sem lactose nova acores,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-nova-acores-7091309.html,unavailable
+leite meio gordo sem lactose,7266935,leite meio gordo sem lactose nova acores,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-nova-acores-7266935.html,accepted
+leite meio gordo sem lactose,7091309,leite meio gordo sem lactose nova acores,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-nova-acores-7091309.html,accepted
 leite meio gordo sem lactose,7630621,leite uht  meio gordo sem lactose gresso,https://www.continente.pt/produto/leite-uht--meio-gordo-sem-lactose-gresso-7630621.html,accepted
 leite meio gordo sem lactose,8079015,leite uht meio gordo manha levissima sem lactose parmalat,https://www.continente.pt/produto/leite-uht-meio-gordo-manha-levissima-sem-lactose-parmalat-8079015.html,accepted
 leite meio gordo sem lactose,8030114,leite uht meio gordo selecionado sem lactose livre matinal,https://www.continente.pt/produto/leite-uht-meio-gordo-selecionado-sem-lactose-livre-matinal-8030114.html,accepted
@@ -132,6 +132,7 @@ ovos class,7377516,ovos classe m l matinados,https://www.continente.pt/produto/o
 ovos class,7696303,ovos classe m l ruby zezerovo,https://www.continente.pt/produto/ovos-classe-m-l-ruby-zezerovo-7696303.html,accepted
 ovos class,8660017,ovos de ar livre classe m l continente,https://www.continente.pt/produto/ovos-de-ar-livre-classe-m-l-continente-8660017.html,accepted
 ovos class,6805484,ovos de ar livre classe m l continente,https://www.continente.pt/produto/ovos-de-ar-livre-classe-m-l-continente-6805484.html,accepted
+ovos class,7536984,ovos de ar livre classe m l matinados,https://www.continente.pt/produto/ovos-de-ar-livre-classe-m-l-matinados-7536984.html,accepted
 ovos class,6664918,ovos de ar livre classe m l matinados,https://www.continente.pt/produto/ovos-de-ar-livre-classe-m-l-matinados-6664918.html,accepted
 ovos class,2501358,ovos de ar livre classe m l matinados,https://www.continente.pt/produto/ovos-de-ar-livre-classe-m-l-matinados-2501358.html,accepted
 ovos class,7066777,ovos de solo classe l continente,https://www.continente.pt/produto/ovos-de-solo-classe-l-continente-7066777.html,accepted
