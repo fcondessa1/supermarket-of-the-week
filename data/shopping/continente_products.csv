@@ -16,6 +16,7 @@ item,product_id,name,url,decision
 ^granola,5778949,granola aveia trigo e chocolate fitness,https://www.continente.pt/produto/granola-aveia-trigo-e-chocolate-fitness-5778949.html,accepted
 ^granola,8961976,granola berry com sementes e arandos nolita,https://www.continente.pt/produto/granola-berry-com-sementes-e-arandos-nolita-8961976.html,accepted
 ^granola,4228611,granola cem porcento,https://www.continente.pt/produto/granola-cem-porcento-4228611.html,accepted
+^granola,8968638,granola chocolate chunks fuel 10k,https://www.continente.pt/produto/granola-chocolate-chunks-fuel-10k-8968638.html,accepted
 ^granola,5515841,granola chocolate e coco cem porcento,https://www.continente.pt/produto/granola-chocolate-e-coco-cem-porcento-5515841.html,accepted
 ^granola,8014497,granola chocolate negro e coco salutem,https://www.continente.pt/produto/granola-chocolate-negro-e-coco-salutem-8014497.html,accepted
 ^granola,6984678,granola chocolate origens bio,https://www.continente.pt/produto/granola-chocolate-origens-bio-6984678.html,accepted
@@ -32,12 +33,12 @@ item,product_id,name,url,decision
 ^granola,8484477,granola frutos secos e sementes nacional,https://www.continente.pt/produto/granola-frutos-secos-e-sementes-nacional-8484477.html,accepted
 ^granola,6938780,granola frutos vermelhos cem porcento,https://www.continente.pt/produto/granola-frutos-vermelhos-cem-porcento-6938780.html,accepted
 ^granola,5515856,granola frutos vermelhos cem porcento,https://www.continente.pt/produto/granola-frutos-vermelhos-cem-porcento-5515856.html,accepted
+^granola,8967521,granola frutos vermelhos fuel 10k,https://www.continente.pt/produto/granola-frutos-vermelhos-fuel-10k-8967521.html,accepted
 ^granola,7443667,granola frutos vermelhos organica rude health,https://www.continente.pt/produto/granola-frutos-vermelhos-organica-rude-health-7443667.html,accepted
 ^granola,6984708,granola frutos vermelhos origens bio,https://www.continente.pt/produto/granola-frutos-vermelhos-origens-bio-6984708.html,accepted
 ^granola,8014496,granola frutos vermelhos salutem,https://www.continente.pt/produto/granola-frutos-vermelhos-salutem-8014496.html,accepted
 ^granola,8014736,granola integral sementes e frutos secos salutem,https://www.continente.pt/produto/granola-integral-sementes-e-frutos-secos-salutem-8014736.html,accepted
 ^granola,5895715,granola krunchy de avela  e chocolate negro barnhouse,https://www.continente.pt/produto/granola-krunchy-de-avela--e-chocolate-negro-barnhouse-5895715.html,accepted
-^granola,7844710,granola laranje chocolate e amendoim energy simple,https://www.continente.pt/produto/granola-laranje-chocolate-e-amendoim-energy-simple-7844710.html,accepted
 ^granola,8961975,granola nutty com sementes e cajus nolita,https://www.continente.pt/produto/granola-nutty-com-sementes-e-cajus-nolita-8961975.html,accepted
 ^granola,7394720,granola original sem gluten cem porcento,https://www.continente.pt/produto/granola-original-sem-gluten-cem-porcento-7394720.html,accepted
 ^granola,7394711,granola proteica cem porcento,https://www.continente.pt/produto/granola-proteica-cem-porcento-7394711.html,accepted
@@ -98,7 +99,6 @@ atum ao natural,8111047,atum posta ao natural minerva,https://www.continente.pt/
 atum ao natural,7535233,atum posta ao natural minerva,https://www.continente.pt/produto/atum-posta-ao-natural-minerva-7535233.html,accepted
 atum ao natural,2494482,atum posta ao natural santa catarina,https://www.continente.pt/produto/atum-posta-ao-natural-santa-catarina-2494482.html,accepted
 atum ao natural,4670909,atum posta ao natural santa catarina,https://www.continente.pt/produto/atum-posta-ao-natural-santa-catarina-4670909.html,accepted
-atum ao natural,7515069,filete de atum ao natural continente,https://www.continente.pt/produto/filete-de-atum-ao-natural-continente-7515069.html,accepted
 atum ao natural,8901245,filete de atum ao natural continente selecao,https://www.continente.pt/produto/filete-de-atum-ao-natural-continente-selecao-8901245.html,accepted
 atum ao natural,5000253,filete de atum ao natural santa catarina,https://www.continente.pt/produto/filete-de-atum-ao-natural-santa-catarina-5000253.html,accepted
 atum ao natural,5605327,filete de atum ao natural tenorio,https://www.continente.pt/produto/filete-de-atum-ao-natural-tenorio-5605327.html,accepted
@@ -106,7 +106,6 @@ atum ao natural,5809344,filete de atum natural tenorio,https://www.continente.pt
 batata doce,2076703,batata doce continente,https://www.continente.pt/produto/batata-doce-continente-2076703.html,accepted
 leite meio gordo sem lactose,8163556,leite meio gordo sem lactose agros,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-agros-8163556.html,accepted
 leite meio gordo sem lactose,4422019,leite meio gordo sem lactose mimosa,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-mimosa-4422019.html,accepted
-leite meio gordo sem lactose,7266935,leite meio gordo sem lactose nova acores,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-nova-acores-7266935.html,accepted
 leite meio gordo sem lactose,7091309,leite meio gordo sem lactose nova acores,https://www.continente.pt/produto/leite-meio-gordo-sem-lactose-nova-acores-7091309.html,accepted
 leite meio gordo sem lactose,7630621,leite uht  meio gordo sem lactose gresso,https://www.continente.pt/produto/leite-uht--meio-gordo-sem-lactose-gresso-7630621.html,accepted
 leite meio gordo sem lactose,8079015,leite uht meio gordo manha levissima sem lactose parmalat,https://www.continente.pt/produto/leite-uht-meio-gordo-manha-levissima-sem-lactose-parmalat-8079015.html,accepted
