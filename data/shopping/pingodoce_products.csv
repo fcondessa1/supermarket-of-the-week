@@ -29,7 +29,6 @@ item,product_id,name,url,decision
 ^mirtilo,1003970,mirtilos embalados beirabaga,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/mirtilos-embalados-beirabaga-1003970.html,accepted
 ^mirtilo,1005153,mirtilos embalados beirabaga,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/mirtilos-embalados-beirabaga-1005153.html,accepted
 ^mirtilo,957832,mirtilos embalados os nossos frescos,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/mirtilos-embalados-os-nossos-frescos-957832.html,accepted
-^mirtilo,962692,mirtilos embalados os nossos frescos,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/mirtilos-embalados-os-nossos-frescos-962692.html,accepted
 ^mirtilo,1006998,mirtilos selecionados embalados pingo doce,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/morangos-e-frutos-vermelhos/mirtilos-selecionados-embalados-pingo-doce-1006998.html,accepted
 arroz basmati,987867,arroz basmati biologico oriente,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/arroz/arroz-basmati-biologico-oriente-987867.html,accepted
 arroz basmati,964229,arroz basmati biologico pingo doce biologico,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/arroz/arroz-basmati-biologico-pingo-doce-biologico-964229.html,accepted
@@ -69,6 +68,7 @@ leite meio gordo sem lactose,950005,leite uht meio gordo sem lactose agros,https
 leite meio gordo sem lactose,948179,leite uht meio gordo sem lactose gresso,https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-sem-lactose%E2%80%8B/leite-uht-meio-gordo-sem-lactose-gresso-948179.html,accepted
 leite meio gordo sem lactose,1010464,leite uht meio gordo sem lactose gresso,https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-sem-lactose%E2%80%8B/leite-uht-meio-gordo-sem-lactose-gresso-1010464.html,accepted
 leite meio gordo sem lactose,574701,leite uht meio gordo sem lactose mimosa,https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-sem-lactose%E2%80%8B/leite-uht-meio-gordo-sem-lactose-mimosa-574701.html,accepted
+leite meio gordo sem lactose,863256,leite uht meio gordo sem lactose pack 4 mimosa,https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-sem-lactose%E2%80%8B/leite-uht-meio-gordo-sem-lactose-pack-4-mimosa-863256.html,accepted
 leite meio gordo sem lactose,831990,leite uht meio gordo sem lactose parmalat,https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-sem-lactose%E2%80%8B/leite-uht-meio-gordo-sem-lactose-parmalat-831990.html,accepted
 leite meio gordo sem lactose,900471,leite uht meio gordo sem lactose pastagem nova acores,https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-sem-lactose%E2%80%8B/leite-uht-meio-gordo-sem-lactose-pastagem-nova-acores-900471.html,accepted
 leite meio gordo sem lactose,919501,leite uht meio gordo sem lactose pingo doce,https://www.pingodoce.pt/home/produtos/leite-e-bebidas-vegetais/leite/leite-sem-lactose%E2%80%8B/leite-uht-meio-gordo-sem-lactose-pingo-doce-919501.html,accepted
@@ -90,7 +90,7 @@ ovos class,889026,ovos de solo classe l pingo doce,https://www.pingodoce.pt/home
 ovos class,889027,ovos de solo classe m pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/ovos-de-solo-classe-m-pingo-doce-889027.html,accepted
 ovos class,889028,ovos de solo classe m pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/ovos-de-solo-classe-m-pingo-doce-889028.html,accepted
 ovos class,1011777,ovos de solo classe m saborosos,https://www.pingodoce.pt/home/produtos/ovos/ovos-de-solo-classe-m-saborosos-1011777.html,accepted
-peito frango,544184,bife/peito de frango a granel nosso talho,https://www.pingodoce.pt/home/produtos/talho/aves/frango/bife%2Fpeito-de-frango-a-granel-nosso-talho-544184.html,accepted
+peito frango,544184,peito de frango a granel nosso talho,https://www.pingodoce.pt/home/produtos/talho/aves/frango/peito-de-frango-a-granel-nosso-talho-544184.html,accepted
 peito frango,421157,peito de frango do campo embalado pingo doce,https://www.pingodoce.pt/home/produtos/talho/aves/frango/peito-de-frango-do-campo-embalado-pingo-doce-421157.html,accepted
 peito frango,465789,peito de frango embalado pingo doce,https://www.pingodoce.pt/home/produtos/talho/aves/frango/peito-de-frango-embalado-pingo-doce-465789.html,accepted
 peito frango,991798,peito de frango embalado pingo doce,https://www.pingodoce.pt/home/produtos/talho/aves/frango/peito-de-frango-embalado-pingo-doce-991798.html,accepted
