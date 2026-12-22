@@ -75,6 +75,7 @@ product_id,name,url
 937654,abacate embalado nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/abacate-embalado-nossa-fruta-e-legumes-937654.html
 394616,abacate hass nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/abacate-hass-nossa-fruta-e-legumes-394616.html
 1005156,abacate selecionado embalado pingo doce,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/abacate-selecionado-embalado-pingo-doce-1005156.html
+1019135,abacaxi aviao del monte,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/abacaxi-aviao-del-monte-1019135.html
 944135,abacaxi cortado nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/abacaxi-cortado-nossa-fruta-e-legumes-944135.html
 920629,abacaxi honeyglow delmonte del monte,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/abacaxi-honeyglow-delmonte-del-monte-920629.html
 46554,abacaxi nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/abacaxi-nossa-fruta-e-legumes-46554.html
@@ -206,7 +207,7 @@ product_id,name,url
 905531,agua com gas arieiro,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-arieiro-905531.html
 640580,agua com gas castello,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-castello-640580.html
 943706,agua com gas evian,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-evian-943706.html
-640578,agua com gas finna pack 4 castello,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-finna-pack-4-castello-640578.html
+640578,agua com gas finna pack 6 castello,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-finna-pack-6-castello-640578.html
 298020,agua com gas frize,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-frize-298020.html
 866421,agua com gas frutos vermelhos pack 4 pedras salgadas,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-frutos-vermelhos-pack-4-pedras-salgadas-866421.html
 558680,agua com gas groselha pack 4 frize,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/aguas/aguas-com-gas/agua-com-gas-groselha-pack-4-frize-558680.html
@@ -1660,6 +1661,7 @@ product_id,name,url
 1007366,bebida isotonica blood orange powerade,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/sumos-e-refrigerantes/energeticas-e-isotonicas/bebida-isotonica-blood-orange-powerade-1007366.html
 987703,bebida isotonica energy isocarb lima e limao prozis,https://www.pingodoce.pt/home/produtos/alternativas-alimentares/nutricao-desportiva/bebidas-iogurtes-e-pudins-proteicos/bebida-isotonica-energy-isocarb-lima-e-limao-prozis-987703.html
 974180,bebida isotonica framboesa prime,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/sumos-e-refrigerantes/energeticas-e-isotonicas/bebida-isotonica-framboesa-prime-974180.html
+1011100,bebida isotonica framboesa prime,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/sumos-e-refrigerantes/energeticas-e-isotonicas/bebida-isotonica-framboesa-prime-1011100.html
 991927,bebida isotonica ice orange prime,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/sumos-e-refrigerantes/energeticas-e-isotonicas/bebida-isotonica-ice-orange-prime-991927.html
 872208,bebida isotonica ice storm 0 acucar powerade,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/sumos-e-refrigerantes/energeticas-e-isotonicas/bebida-isotonica-ice-storm-0-acucar-powerade-872208.html
 1006816,bebida isotonica ice storm 0 acucar powerade,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/sumos-e-refrigerantes/energeticas-e-isotonicas/bebida-isotonica-ice-storm-0-acucar-powerade-1006816.html
@@ -2045,13 +2047,11 @@ product_id,name,url
 669799,bolachas choco biscuits milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-biscuits-milka-669799.html
 993433,bolachas choco bom mini cacau chip sem gluten pack 3 gullon,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-bom-mini-cacau-chip-sem-gluten-pack-3-gullon-993433.html
 988584,bolachas choco cookies & nuts milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-cookies-%26-nuts-milka-988584.html
-737718,bolachas choco cookies xl milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-cookies-xl-milka-737718.html
 938603,bolachas choco finas milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-finas-milka-938603.html
 974104,bolachas choco flakes choco muerdos cuetara,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-flakes-choco-muerdos-cuetara-974104.html
 914266,bolachas choco mini cookies milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-mini-cookies-milka-914266.html
 990492,bolachas choco mini stars milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-mini-stars-milka-990492.html
 958713,bolachas choco minis leibniz,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-infantis/bolachas-choco-minis-leibniz-958713.html
-960223,bolachas choco moo milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-moo-milka-960223.html
 960222,bolachas choco sticks milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-sticks-milka-960222.html
 1004959,bolachas choco wafer avela milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-wafer-avela-milka-1004959.html
 630622,bolachas choco wafer chocolate branco milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-choco-wafer-chocolate-branco-milka-630622.html
@@ -2088,7 +2088,6 @@ product_id,name,url
 925246,bolachas com pepitas choco chips gullon,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-com-pepitas-choco-chips-gullon-925246.html
 990524,bolachas com pepitas de chocolate energy chiquilin pack 5 artiach,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-infantis/bolachas-com-pepitas-de-chocolate-energy-chiquilin-pack-5-artiach-990524.html
 827388,bolachas com pepitas de chocolate nacional,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-com-pepitas-de-chocolate-nacional-827388.html
-58643,bolachas com pepitas de chocolate originais chips ahoy,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-com-pepitas-de-chocolate-originais-chips-ahoy-58643.html
 991429,bolachas com pepitas de chocolate originais chips ahoy,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-com-pepitas-de-chocolate-originais-chips-ahoy-991429.html
 765391,bolachas com pepitas de chocolate pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-com-pepitas-de-chocolate-pingo-doce-765391.html
 860244,bolachas com pepitas de chocolate xl chips ahoy,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-com-pepitas-de-chocolate-xl-chips-ahoy-860244.html
@@ -2116,7 +2115,6 @@ product_id,name,url
 14156,bolachas cracker carr's table water carr's,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-agua-e-sal-e-salgadas/bolachas-cracker-carr%27s-table-water-carr%27s-14156.html
 970347,bolachas cracker sem gluten pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-agua-e-sal-e-salgadas/bolachas-cracker-sem-gluten-pingo-doce-970347.html
 771684,bolachas cracker tuc,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-cracker-tuc-771684.html
-18885,bolachas cracker tuc bacon tuc,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-agua-e-sal-e-salgadas/bolachas-cracker-tuc-bacon-tuc-18885.html
 976249,bolachas cracker tuc com ervas aromaticas tuc,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-agua-e-sal-e-salgadas/bolachas-cracker-tuc-com-ervas-aromaticas-tuc-976249.html
 759872,bolachas cracker tuc com queijo tuc,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-agua-e-sal-e-salgadas/bolachas-cracker-tuc-com-queijo-tuc-759872.html
 697760,bolachas cracker tuc cream & onion tuc,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-agua-e-sal-e-salgadas/bolachas-cracker-tuc-cream-%26-onion-tuc-697760.html
@@ -2262,7 +2260,6 @@ product_id,name,url
 1009888,bolachas infantis hookies dragons com chocolate gullon,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-infantis/bolachas-infantis-hookies-dragons-com-chocolate-gullon-1009888.html
 949988,bolachas infantis zoo leibniz,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-infantis/bolachas-infantis-zoo-leibniz-949988.html
 604515,bolachas integrais de alfarroba cem porcento,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/fibra-tortitas-e-marinheiras/bolachas-integrais-de-alfarroba-cem-porcento-604515.html
-925614,bolachas integrais pack 4 pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/fibra-tortitas-e-marinheiras/bolachas-integrais-pack-4-pingo-doce-925614.html
 38933,bolachas integrais pack 6 vieira,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/fibra-tortitas-e-marinheiras/bolachas-integrais-pack-6-vieira-38933.html
 838214,bolachas integrais vitalday com pepitas de fruta gullon,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/fibra-tortitas-e-marinheiras/bolachas-integrais-vitalday-com-pepitas-de-fruta-gullon-838214.html
 857928,bolachas joaninhas pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-joaninhas-pingo-doce-857928.html
@@ -2338,6 +2335,7 @@ product_id,name,url
 658753,bolachas oreo cobertas chocolate branco pack 6 oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-cobertas-chocolate-branco-pack-6-oreo-658753.html
 658752,bolachas oreo cobertas chocolate de leite pack 6 oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-cobertas-chocolate-de-leite-pack-6-oreo-658752.html
 972875,bolachas oreo com recheio de baunilha e tiramisu oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-com-recheio-de-baunilha-e-tiramisu-oreo-972875.html
+825082,bolachas oreo com recheio de morango oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-com-recheio-de-morango-oreo-825082.html
 619802,bolachas oreo com recheio original oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-com-recheio-original-oreo-619802.html
 745658,bolachas oreo com recheio original oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-com-recheio-original-oreo-745658.html
 729230,bolachas oreo com recheio original pack 10 oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-com-recheio-original-pack-10-oreo-729230.html
@@ -2345,7 +2343,6 @@ product_id,name,url
 962512,bolachas oreo duplo creme oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-duplo-creme-oreo-962512.html
 998341,bolachas oreo duplo creme pack 6 oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-duplo-creme-pack-6-oreo-998341.html
 803964,bolachas oreo golden com recheio oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-golden-com-recheio-oreo-803964.html
-826091,bolachas oreo golden com recheio oreo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/bolachas-oreo-golden-com-recheio-oreo-826091.html
 975393,bolachas pastas classicas gullon,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/biscoitos-e-sortidos/bolachas-pastas-classicas-gullon-975393.html
 1013961,bolachas petalas de chocolate e laranja pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/maria-manteiga-e-classicas/bolachas-petalas-de-chocolate-e-laranja-pingo-doce-1013961.html
 1013956,bolachas petalas de chocolate e morango pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/maria-manteiga-e-classicas/bolachas-petalas-de-chocolate-e-morango-pingo-doce-1013956.html
@@ -2401,6 +2398,7 @@ product_id,name,url
 673347,bolachas torradas pack 4 pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/maria-manteiga-e-classicas/bolachas-torradas-pack-4-pingo-doce-673347.html
 976542,bolachas torradas pack 6 nacional,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/maria-manteiga-e-classicas/bolachas-torradas-pack-6-nacional-976542.html
 977949,bolachas torradas vieira,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/maria-manteiga-e-classicas/bolachas-torradas-vieira-977949.html
+646605,bolachas tosta rica mini go pack 8 cuetara,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-infantis/bolachas-tosta-rica-mini-go-pack-8-cuetara-646605.html
 759849,bolachas tosta rica originais cuetara,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-infantis/bolachas-tosta-rica-originais-cuetara-759849.html
 955061,bolachas tostadas diet nature gullon,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/bolachas-tostadas-diet-nature-gullon-955061.html
 673348,bolachas tostadas pack 4 pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/maria-manteiga-e-classicas/bolachas-tostadas-pack-4-pingo-doce-673348.html
@@ -2442,7 +2440,6 @@ product_id,name,url
 902502,bolachas wafers cubos com limao vieira,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/bolachas-wafers-cubos-com-limao-vieira-902502.html
 895092,bolachas wafers de canela pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/bolachas-wafers-de-canela-pingo-doce-895092.html
 897692,bolachas wafers duplo chocolate loacker,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/bolachas-wafers-duplo-chocolate-loacker-897692.html
-972979,bolachas wafers finas com recheio de chocolate negro triunfo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/bolachas-wafers-finas-com-recheio-de-chocolate-negro-triunfo-972979.html
 972980,bolachas wafers finas com recheio de chocolate triunfo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/bolachas-wafers-finas-com-recheio-de-chocolate-triunfo-972980.html
 863407,bolachas wafers limao loacker,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/bolachas-wafers-limao-loacker-863407.html
 908106,bolachas wafers quadratini com recheio avela loacker,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/bolachas-wafers-quadratini-com-recheio-avela-loacker-908106.html
@@ -2503,7 +2500,6 @@ product_id,name,url
 493350,bolo manhazitos choco chips manhazitos,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/bolo-manhazitos-choco-chips-manhazitos-493350.html
 493349,bolo manhazitos de leite e pepitas de chocolate manhazitos,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/bolo-manhazitos-de-leite-e-pepitas-de-chocolate-manhazitos-493349.html
 1011554,bolo manhazitos de leite e pepitas de chocolate manhazitos,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/bolo-manhazitos-de-leite-e-pepitas-de-chocolate-manhazitos-1011554.html
-1010718,bolo manhazitos extra choco manhazitos,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/bolo-manhazitos-extra-choco-manhazitos-1010718.html
 773673,bolo manhazitos planetus  50% acucares manhazitos,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/bolo-manhazitos-planetus--50%25-acucares-manhazitos-773673.html
 644648,bolo manhazitos planetus leite manhazitos,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/bolo-manhazitos-planetus-leite-manhazitos-644648.html
 700832,bolo manhazitos planetus leite manhazitos,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/bolo-manhazitos-planetus-leite-manhazitos-700832.html
@@ -2733,7 +2729,6 @@ product_id,name,url
 971107,bombons de chocolate frutos do mar guylian,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-frutos-do-mar-guylian-971107.html
 949486,bombons de chocolate frutos do mar jacquot,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-frutos-do-mar-jacquot-949486.html
 1014147,bombons de chocolate frutos do mar meltie,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-frutos-do-mar-meltie-1014147.html
-740232,bombons de chocolate i love milka milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-i-love-milka-milka-740232.html
 807061,bombons de chocolate jacquot,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-jacquot-807061.html
 987374,bombons de chocolate kinder kinder,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-kinder-kinder-987374.html
 277062,bombons de chocolate kinder schoko bons kinder,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-kinder-schoko-bons-kinder-277062.html
@@ -2757,6 +2752,7 @@ product_id,name,url
 965310,bombons de chocolate negro candycat,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-negro-candycat-965310.html
 964714,bombons de chocolate negro champs elysees  lindt,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-negro-champs-elysees--lindt-964714.html
 919574,bombons de chocolate negro com laranja after eight,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-negro-com-laranja-after-eight-919574.html
+1012798,bombons de chocolate negro com laranja after eight,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-negro-com-laranja-after-eight-1012798.html
 16855,bombons de chocolate negro com menta after eight,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-negro-com-menta-after-eight-16855.html
 964933,bombons de chocolate negro com recheio de avela baci,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-negro-com-recheio-de-avela-baci-964933.html
 708219,bombons de chocolate negro delaviuda,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/bombons/bombons-de-chocolate-negro-delaviuda-708219.html
@@ -2859,6 +2855,7 @@ product_id,name,url
 915871,cabo para recargas 120m ultra,https://www.pingodoce.pt/home/produtos/limpeza/casa/esfregonas-vassouras-e-mopas/cabo-para-recargas-120m-ultra-915871.html
 984797,cabos de arranque 300a osc160 osram,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/auto-jardim-e-bricolagem/cabos-de-arranque-300a-osc160-osram-984797.html
 1012922,cabrito a granel nosso talho,https://www.pingodoce.pt/home/produtos/talho/borrego-cabrito-e-coelho%E2%80%8B/cabrito-a-granel-nosso-talho-1012922.html
+1012344,cabrito a granel nosso talho ,https://www.pingodoce.pt/home/produtos/talho/borrego-cabrito-e-coelho%E2%80%8B/cabrito-a-granel-nosso-talho--1012344.html
 966294,cabrito assado com batatinhas comida fresca,https://www.pingodoce.pt/home/produtos/take-away/prato-principal-e-acompanhamento/cabrito-assado-com-batatinhas-comida-fresca-966294.html
 994735,cabrito assado com batatinhas comida fresca,https://www.pingodoce.pt/home/produtos/congelados/refeicoes-e-salgados/comida-fresca---refeicoes-congeladas/cabrito-assado-com-batatinhas-comida-fresca-994735.html
 882767,cacarola com asas 24cm celar,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/cozinha/loica-e-utensilios/cacarola-com-asas-24cm-celar-882767.html
@@ -3200,6 +3197,7 @@ product_id,name,url
 767363,capsulas de achocolatado dolce gusto nesquik nescafe dolce gusto,https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/capsulas-de-cafe/capsulas-de-achocolatado-dolce-gusto-nesquik-nescafe-dolce-gusto-767363.html
 659065,capsulas de cafe aromatico pingo doce,https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/capsulas-de-cafe/capsulas-de-cafe-aromatico-pingo-doce-659065.html
 942281,capsulas de cafe aromatico pingo doce,https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/capsulas-de-cafe/capsulas-de-cafe-aromatico-pingo-doce-942281.html
+921221,capsulas de cafe aromatico pingo doce 48un pingo doce,https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/capsulas-de-cafe/capsulas-de-cafe-aromatico-pingo-doce-48un-pingo-doce-921221.html
 949924,capsulas de cafe aveludado pingo doce,https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/capsulas-de-cafe/capsulas-de-cafe-aveludado-pingo-doce-949924.html
 977931,capsulas de cafe biologico pingo doce biologico,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/biologico/capsulas-de-cafe-biologico-pingo-doce-biologico-977931.html
 926125,capsulas de cafe bocage nicola,https://www.pingodoce.pt/home/produtos/cafe-cha-e-achocolatados/capsulas-de-cafe/capsulas-de-cafe-bocage-nicola-926125.html
@@ -4294,11 +4292,14 @@ product_id,name,url
 998557,coffret dance midnight muse shakira,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-dance-midnight-muse-shakira-998557.html
 998516,coffret dark temptation axe,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-dark-temptation-axe-998516.html
 998496,coffret essenciais desporto dove,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-essenciais-desporto-dove-998496.html
+1015012,coffret footballer captain old spice,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/coffret-footballer-captain-old-spice-1015012.html
 983253,coffret frozen disney,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-frozen-disney-983253.html
 998485,coffret hidratacao completa cacau vaseline,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-hidratacao-completa-cacau-vaseline-998485.html
 998050,coffret ice dive eau de toilette adidas,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-ice-dive-eau-de-toilette-adidas-998050.html
 998555,coffret king of seduction antonio banderas,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-king-of-seduction-antonio-banderas-998555.html
 998534,coffret maquilhagem frozen,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-maquilhagem-frozen-998534.html
+998386,coffret maquina de barbear fusion 5 uefa gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/coffret-maquina-de-barbear-fusion-5-uefa-gillette-998386.html
+1015029,coffret oral b vitality pro oral b,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/coffret-oral-b-vitality-pro-oral-b-1015029.html
 998494,coffret ritual de hidratacao completa dove,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-ritual-de-hidratacao-completa-dove-998494.html
 998558,coffret the icon antonio banderas,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-the-icon-antonio-banderas-998558.html
 895203,coffret udv night ulric de varens,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/coffret-udv-night-ulric-de-varens-895203.html
@@ -4822,6 +4823,7 @@ product_id,name,url
 464167,comida seca para gato adulto com salmao purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-com-salmao-purina-one-464167.html
 955352,comida seca para gato adulto com salmao purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-com-salmao-purina-one-955352.html
 956229,comida seca para gato adulto com vaca whiskas,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-com-vaca-whiskas-956229.html
+414238,comida seca para gato adulto de frango e arroz purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-de-frango-e-arroz-purina-one-414238.html
 922073,comida seca para gato adulto esterilizado com frango affinity ultima,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-esterilizado-com-frango-affinity-ultima-922073.html
 974054,comida seca para gato adulto esterilizado com frango affinity ultima,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-esterilizado-com-frango-affinity-ultima-974054.html
 990780,comida seca para gato adulto esterilizado com frango affinity ultima,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-esterilizado-com-frango-affinity-ultima-990780.html
@@ -4833,7 +4835,6 @@ product_id,name,url
 990793,comida seca para gato adulto esterilizado com vaca affinity ultima,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-esterilizado-com-vaca-affinity-ultima-990793.html
 1006530,comida seca para gato adulto esterilizado high protein frango purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-esterilizado-high-protein-frango-purina-one-1006530.html
 1006529,comida seca para gato adulto esterilizado high protein salmao purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-adulto-esterilizado-high-protein-salmao-purina-one-1006529.html
-968736,comida seca para gato anti bolas de pelo com salmao kitty,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-anti-bolas-de-pelo-com-salmao-kitty-968736.html
 963250,comida seca para gato apetite dificil com bacalhau e truta purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-apetite-dificil-com-bacalhau-e-truta-purina-one-963250.html
 991941,comida seca para gato bolas de pelo affinity ultima,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-bolas-de-pelo-affinity-ultima-991941.html
 922807,comida seca para gato bolas de pelo com peru affinity ultima,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/comida-seca-para-gato-bolas-de-pelo-com-peru-affinity-ultima-922807.html
@@ -5476,7 +5477,6 @@ product_id,name,url
 699910,creme vegetal de soja para culinaria alpro,https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/natas-bechamel-e-chantilly/creme-vegetal-de-soja-para-culinaria-alpro-699910.html
 986097,creme vegetal de soja para culinaria light pingo doce,https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/natas-bechamel-e-chantilly/creme-vegetal-de-soja-para-culinaria-light-pingo-doce-986097.html
 960351,creme vegetal de soja para culinaria pingo doce,https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/natas-bechamel-e-chantilly/creme-vegetal-de-soja-para-culinaria-pingo-doce-960351.html
-948534,creme vegetal flora,https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/creme-vegetal-flora-948534.html
 976167,creme vegetal liquido becel,https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/creme-vegetal-liquido-becel-976167.html
 331288,creme vegetal liquido para culinaria vaqueiro,https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/creme-vegetal-liquido-para-culinaria-vaqueiro-331288.html
 817746,creme vegetal original becel pro activ,https://www.pingodoce.pt/home/produtos/manteiga-margarina-e-natas/manteiga-e-margarina/creme-vegetal-original-becel-pro-activ-817746.html
@@ -5686,6 +5686,7 @@ product_id,name,url
 899653,desodorizante roll on antitranspirante invisivel black & white be beauty,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/be-beauty/desodorizante-roll-on-antitranspirante-invisivel-black-%26-white-be-beauty-899653.html
 988117,desodorizante roll on baunilha 48h dove,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/desodorizantes/desodorizante-roll-on-baunilha-48h-dove-988117.html
 542261,desodorizante roll on bio eficacia garnier,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/desodorizantes/desodorizante-roll-on-bio-eficacia-garnier-542261.html
+539489,desodorizante roll on biorythm rexona,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/desodorizantes/desodorizante-roll-on-biorythm-rexona-539489.html
 1004877,desodorizante roll on black & white authentic nivea,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/desodorizantes/desodorizante-roll-on-black-%26-white-authentic-nivea-1004877.html
 1004879,desodorizante roll on black & white epic night nivea men,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/desodorizantes/desodorizante-roll-on-black-%26-white-epic-night-nivea-men-1004879.html
 801927,desodorizante roll on black & white fresh nivea,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/desodorizantes/desodorizante-roll-on-black-%26-white-fresh-nivea-801927.html
@@ -6626,6 +6627,7 @@ product_id,name,url
 954744,espuma caracois perfeitos pantene,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cabelo/produtos-para-pentear/espuma-caracois-perfeitos-pantene-954744.html
 648295,espuma caracois perfeitos syoss,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cabelo/produtos-para-pentear/espuma-caracois-perfeitos-syoss-648295.html
 824127,espuma de barbear aloe vera skino,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/espuma-de-barbear-aloe-vera-skino-824127.html
+98985,espuma de barbear classic sensitive gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/espuma-de-barbear-classic-sensitive-gillette-98985.html
 829449,espuma de barbear cool series sensitive gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/espuma-de-barbear-cool-series-sensitive-gillette-829449.html
 602074,espuma de barbear sensitive nivea men,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/espuma-de-barbear-sensitive-nivea-men-602074.html
 813699,espuma de barbear series calmante gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/espuma-de-barbear-series-calmante-gillette-813699.html
@@ -6825,6 +6827,7 @@ product_id,name,url
 510599,feijao branco cozido em lata compal,https://www.pingodoce.pt/home/produtos/mercearia/conservas/feijao-grao-e-outros/feijao-branco-cozido-em-lata-compal-510599.html
 994238,feijao branco cozido vacuo nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/feijao-branco-cozido-vacuo-nossa-fruta-e-legumes-994238.html
 44618,feijao branco em lata pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/conservas/feijao-grao-e-outros/feijao-branco-em-lata-pingo-doce-44618.html
+760272,feijao branco lata pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/conservas/feijao-grao-e-outros/feijao-branco-lata-pingo-doce-760272.html
 918842,feijao branco seco pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/feijao-branco-seco-pingo-doce-918842.html
 961832,feijao carioca santiago,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/feijao-carioca-santiago-961832.html
 906314,feijao catarino seco pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/feijao-catarino-seco-pingo-doce-906314.html
@@ -6876,7 +6879,6 @@ product_id,name,url
 902493,fermento de padeiro em po royal,https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/fermento-de-padeiro-em-po-royal-902493.html
 758820,fermento em po pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/fermento-em-po-pingo-doce-758820.html
 15880,fermento em po royal,https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/fermento-em-po-royal-15880.html
-15881,fermento em po royal,https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/fermento-em-po-royal-15881.html
 950168,fermento em po royal,https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/fermento-em-po-royal-950168.html
 254362,ferradura de chocolate nossa padaria,https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pastelaria/bolos-individuais%E2%80%8B/ferradura-de-chocolate-nossa-padaria-254362.html
 832294,ferradura de chocolate nossa padaria,https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pastelaria/bolos-individuais%E2%80%8B/ferradura-de-chocolate-nossa-padaria-832294.html
@@ -7010,7 +7012,6 @@ product_id,name,url
 944657,filtros de cafe nº2 silvex,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/eletrodomesticos/maquinas-cafe-e-jarros-eletricos/filtros-de-cafe-n%C2%BA2-silvex-944657.html
 973143,filtros de cafe nº4 pingo doce,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/eletrodomesticos/maquinas-cafe-e-jarros-eletricos/filtros-de-cafe-n%C2%BA4-pingo-doce-973143.html
 890292,fingers de espinafres 10un iglo green cuisine,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/fingers-de-espinafres-10un-iglo-green-cuisine-890292.html
-889230,fio dentario 3 em 1 jordan,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/fio-dentario/fio-dentario-3-em-1-jordan-889230.html
 629159,fio dentario 50 metros colgate,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/fio-dentario/fio-dentario-50-metros-colgate-629159.html
 44601,fio dentario 50 metros sensodyne,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/fio-dentario/fio-dentario-50-metros-sensodyne-44601.html
 933989,fio dentario com carvao ativado pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/fio-dentario-com-carvao-ativado-pingo-doce-933989.html
@@ -7134,8 +7135,8 @@ product_id,name,url
 960628,fralda incontinencia super pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/fralda-incontinencia-super-pingo-doce-960628.html
 1011380,fralda para incontinencia large tena,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/incontinencia/fraldas-incontinencia/fralda-para-incontinencia-large-tena-1011380.html
 1011379,fralda para incontinencia medio tena,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/incontinencia/fraldas-incontinencia/fralda-para-incontinencia-medio-tena-1011379.html
-1017819,fralda protect&dry t5 cuida bebe 68un cuida bebe,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/cuida-bebe/fralda-protect%26dry-t5-cuida-bebe-68un-cuida-bebe-1017819.html
-1017820,fralda protect&dry t6 cuida bebe 62un cuida bebe,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/cuida-bebe/fralda-protect%26dry-t6-cuida-bebe-62un-cuida-bebe-1017820.html
+1017819,fralda protect & dry t5 cuida bebe,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/cuida-bebe/fralda-protect-%26-dry-t5-cuida-bebe-1017819.html
+1017820,fralda protect & dry t6 cuida bebe,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/cuida-bebe/fralda-protect-%26-dry-t6-cuida-bebe-1017820.html
 998952,fraldas activity +15kg t7 dodot,https://www.pingodoce.pt/home/produtos/bebe-e-crianca/fraldas-e-toalhitas/fraldas-t5-t7/fraldas-activity-%2B15kg-t7-dodot-998952.html
 818891,fraldas activity extra t3 7 11kg dodot,https://www.pingodoce.pt/home/produtos/bebe-e-crianca/fraldas-e-toalhitas/fraldas-t3-t4/fraldas-activity-extra-t3-7-11kg-dodot-818891.html
 818901,fraldas activity extra t4+ 10 15kg dodot,https://www.pingodoce.pt/home/produtos/bebe-e-crianca/fraldas-e-toalhitas/fraldas-t3-t4/fraldas-activity-extra-t4%2B-10-15kg-dodot-818901.html
@@ -7711,7 +7712,6 @@ product_id,name,url
 910855,gelado proteina caramelo salgado go active,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-estilo-americano/gelado-proteina-caramelo-salgado-go-active-910855.html
 971642,gelado rol ola,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-barra-sandwich-e-bites/gelado-rol-ola-971642.html
 993759,gelado romantica original carte d'or,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-familiares/gelado-romantica-original-carte-d%27or-993759.html
-971074,gelado salted caramel les desserts carte d'or,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-familiares/gelado-salted-caramel-les-desserts-carte-d%27or-971074.html
 961291,gelado sandwich xxl filipinos ola,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-barra-sandwich-e-bites/gelado-sandwich-xxl-filipinos-ola-961291.html
 419521,gelado selecao caramelo pingo doce,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-familiares/gelado-selecao-caramelo-pingo-doce-419521.html
 419526,gelado selecao stracciatella pingo doce,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-familiares/gelado-selecao-stracciatella-pingo-doce-419526.html
@@ -7764,7 +7764,6 @@ product_id,name,url
 1010255,gelados mini cones com cobertura de chocolate de leite e branco pingo doce,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-de-cone/gelados-mini-cones-com-cobertura-de-chocolate-de-leite-e-branco-pingo-doce-1010255.html
 992368,gelados mini cones de chocolate e morango pingo doce,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-de-cone/gelados-mini-cones-de-chocolate-e-morango-pingo-doce-992368.html
 821647,gelados mini majestic amendoas pingo doce,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-de-pauzinho/gelados-mini-majestic-amendoas-pingo-doce-821647.html
-622764,gelados mini majestic mix pingo doce,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-de-pauzinho/gelados-mini-majestic-mix-pingo-doce-622764.html
 1003936,gelados mini signature pistachio e chocolate magnum,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-de-pauzinho/gelados-mini-signature-pistachio-e-chocolate-magnum-1003936.html
 974248,gelados mochi de caramelo pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/gelados-mochi-de-caramelo-pingo-doce-974248.html
 928314,gelados sandwich cookies & cream pingo doce,https://www.pingodoce.pt/home/produtos/congelados/gelados-e-sobremesas/gelados-barra-sandwich-e-bites/gelados-sandwich-cookies-%26-cream-pingo-doce-928314.html
@@ -7920,7 +7919,6 @@ product_id,name,url
 939978,gomas favoritos pica haribo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/gomas/gomas-favoritos-pica-haribo-939978.html
 939975,gomas funky mix haribo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/gomas/gomas-funky-mix-haribo-939975.html
 954050,gomas jelly beans vidal,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/gomas/gomas-jelly-beans-vidal-954050.html
-993359,gomas linguas de morango chupa chups,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/gomas-linguas-de-morango-chupa-chups-993359.html
 952561,gomas linguas multicolor vidal,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/gomas/gomas-linguas-multicolor-vidal-952561.html
 775940,gomas marshmallows pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/gomas/gomas-marshmallows-pingo-doce-775940.html
 822672,gomas mega roulette haribo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/gomas/gomas-mega-roulette-haribo-822672.html
@@ -8403,7 +8401,6 @@ product_id,name,url
 962555,iogurte grego natural pack 4 oikos danone,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-pack-4-oikos-danone-962555.html
 1010154,iogurte grego natural pack 4 oikos danone,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-pack-4-oikos-danone-1010154.html
 969076,iogurte grego natural pastoret,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-pastoret-969076.html
-741389,iogurte grego natural pingo doce,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-pingo-doce-741389.html
 940497,iogurte grego natural pingo doce,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-pingo-doce-940497.html
 1017720,iogurte grego natural pingo doce,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-gregos%E2%80%8B/iogurte-grego-natural-pingo-doce-1017720.html
 909562,iogurte grego natural yaos nestle,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-naturais%E2%80%8B/iogurte-grego-natural-yaos-nestle-909562.html
@@ -8567,7 +8564,6 @@ product_id,name,url
 996343,iogurte liquido proteina morango com creatina premyer,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-liquidos%E2%80%8B/iogurte-liquido-proteina-morango-com-creatina-premyer-996343.html
 977518,iogurte liquido proteina morango danone,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-liquidos%E2%80%8B/iogurte-liquido-proteina-morango-danone-977518.html
 977633,iogurte liquido proteina morango e banana mimosa,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-liquidos%E2%80%8B/iogurte-liquido-proteina-morango-e-banana-mimosa-977633.html
-992920,iogurte liquido proteina morango e banana pack 4 lindahls,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-liquidos%E2%80%8B/iogurte-liquido-proteina-morango-e-banana-pack-4-lindahls-992920.html
 884782,iogurte liquido proteina morango e framboesa yopro danone,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-liquidos%E2%80%8B/iogurte-liquido-proteina-morango-e-framboesa-yopro-danone-884782.html
 1015053,iogurte liquido proteina morango pack 4 go active,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-magros%E2%80%8B/iogurte-liquido-proteina-morango-pack-4-go-active-1015053.html
 996346,iogurte liquido proteina natural com creatina premyer,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-liquidos%E2%80%8B/iogurte-liquido-proteina-natural-com-creatina-premyer-996346.html
@@ -8828,6 +8824,7 @@ product_id,name,url
 1016948,kiwi amarelo nacional os nossos frescos,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/kiwi-amarelo-nacional-os-nossos-frescos-1016948.html
 847103,kiwi green zespri embalado zespri,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/kiwi-green-zespri-embalado-zespri-847103.html
 821640,kiwi sungold zespri embalado zespri,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/kiwi-sungold-zespri-embalado-zespri-821640.html
+1016795,kiwi verde nacional embalado nossos frescos,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/kiwi-verde-nacional-embalado-nossos-frescos-1016795.html
 31239,kiwi verde nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/kiwi-verde-nossa-fruta-e-legumes-31239.html
 878101,kiwi vermelho nacional embalado nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/fruta-da-epoca/kiwi-vermelho-nacional-embalado-nossa-fruta-e-legumes-878101.html
 905966,kombucha coco pingo doce,https://www.pingodoce.pt/home/produtos/aguas-sumos-e-refrigerantes/sumos-e-refrigerantes/smoothies-e-sumos-refrigerados/kombucha-coco-pingo-doce-905966.html
@@ -9270,6 +9267,7 @@ product_id,name,url
 959055,lentilhas verdes pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/lentilhas-verdes-pingo-doce-959055.html
 968004,lentilhas vermelhas cimarrom,https://www.pingodoce.pt/home/produtos/mercearia/arroz-massa-e-leguminosas/leguminosas/lentilhas-vermelhas-cimarrom-968004.html
 900477,levedura fresca nossa padaria,https://www.pingodoce.pt/home/produtos/mercearia/farinha-fermento-e-acucar/farinha-fermento-e-pao-ralado/levedura-fresca-nossa-padaria-900477.html
+938248,lichias nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/lichias-nossa-fruta-e-legumes-938248.html
 1015840,licor amarguinha amarguinha,https://www.pingodoce.pt/home/produtos/espirituosas/licores/licor-amarguinha-amarguinha-1015840.html
 965612,licor amarguinha creme amarguinha,https://www.pingodoce.pt/home/produtos/espirituosas/licores/licor-amarguinha-creme-amarguinha-965612.html
 984495,licor amarguinha creme tarte de amendoa e caramelo amarguinha,https://www.pingodoce.pt/home/produtos/espirituosas/licores/licor-amarguinha-creme-tarte-de-amendoa-e-caramelo-amarguinha-984495.html
@@ -9485,6 +9483,7 @@ product_id,name,url
 49931,lixivia tradicional neoblanc,https://www.pingodoce.pt/home/produtos/limpeza/casa/lixivias/lixivia-tradicional-neoblanc-49931.html
 892765,lixivia tradicional ultra,https://www.pingodoce.pt/home/produtos/limpeza/casa/lixivias/lixivia-tradicional-ultra-892765.html
 943981,lixivia tradicional ultra,https://www.pingodoce.pt/home/produtos/limpeza/casa/lixivias/lixivia-tradicional-ultra-943981.html
+15440,locao after shave cool wave gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/locao-after-shave-cool-wave-gillette-15440.html
 57364,locao after shave whitewater old spice,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/locao-after-shave-whitewater-old-spice-57364.html
 817360,locao autobronzeadora summer revived para pele escura dove,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cuidados-solares/bronzeadores-e-after-sun/locao-autobronzeadora-summer-revived-para-pele-escura-dove-817360.html
 822051,locao bons sonhos para bebe johnson's baby,https://www.pingodoce.pt/home/produtos/bebe-e-crianca/banho-e-higiene/protecao-e-hidratacao-infantil/locao-bons-sonhos-para-bebe-johnson%27s-baby-822051.html
@@ -9568,6 +9567,7 @@ product_id,name,url
 904923,lulas recheadas familiar comida fresca,https://www.pingodoce.pt/home/produtos/take-away/prato-principal-e-acompanhamento/lulas-recheadas-familiar-comida-fresca-904923.html
 948208,lulinhas congeladas pescanova,https://www.pingodoce.pt/home/produtos/peixaria/polvo-lula-pota-e-choco/congelado/lulinhas-congeladas-pescanova-948208.html
 957487,luva de escovagem e massagem love & pets,https://www.pingodoce.pt/home/produtos/animais/cao/higiene-e-acessorios-cao/luva-de-escovagem-e-massagem-love-%26-pets-957487.html
+989396,luvas de jardim gardenic,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/auto-jardim-e-bricolagem/luvas-de-jardim-gardenic-989396.html
 776832,luvas de limpeza descartaveis medio/grande home 7,https://www.pingodoce.pt/home/produtos/limpeza/casa/luvas-panos-e-acessorios/luvas-de-limpeza-descartaveis-medio%2Fgrande-home-7-776832.html
 810537,luvas de limpeza extra sensation medias/grandes vileda,https://www.pingodoce.pt/home/produtos/limpeza/casa/luvas-panos-e-acessorios/luvas-de-limpeza-extra-sensation-medias%2Fgrandes-vileda-810537.html
 692250,luvas de limpeza medio/grande vileda,https://www.pingodoce.pt/home/produtos/limpeza/casa/luvas-panos-e-acessorios/luvas-de-limpeza-medio%2Fgrande-vileda-692250.html
@@ -10713,6 +10713,7 @@ product_id,name,url
 980991,noodles sabor a frango indomie,https://www.pingodoce.pt/home/produtos/mercearia/sopas-e-refeicoes-pre-preparadas/noodles/noodles-sabor-a-frango-indomie-980991.html
 968820,noodles sabor a frango koka,https://www.pingodoce.pt/home/produtos/mercearia/sopas-e-refeicoes-pre-preparadas/noodles/noodles-sabor-a-frango-koka-968820.html
 803891,noodles sabor a frango pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/sopas-e-refeicoes-pre-preparadas/noodles/noodles-sabor-a-frango-pingo-doce-803891.html
+980525,noodles sabor a frango piri piri knorr,https://www.pingodoce.pt/home/produtos/mercearia/sopas-e-refeicoes-pre-preparadas/noodles/noodles-sabor-a-frango-piri-piri-knorr-980525.html
 467644,noodles sabor a galinha knorr,https://www.pingodoce.pt/home/produtos/mercearia/sopas-e-refeicoes-pre-preparadas/noodles/noodles-sabor-a-galinha-knorr-467644.html
 990949,noodles sabor a tom yum koka,https://www.pingodoce.pt/home/produtos/mercearia/sopas-e-refeicoes-pre-preparadas/noodles/noodles-sabor-a-tom-yum-koka-990949.html
 968822,noodles sabor a tomate koka,https://www.pingodoce.pt/home/produtos/mercearia/sopas-e-refeicoes-pre-preparadas/noodles/noodles-sabor-a-tomate-koka-968822.html
@@ -11292,6 +11293,7 @@ product_id,name,url
 1014725,pao tostado com alho e salsa pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/tostas-gressinos-e-croutons/pao-tostado-com-alho-e-salsa-pingo-doce-1014725.html
 753847,pao tostado com azeite alho e salsa dulcesol,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/tostas-gressinos-e-croutons/pao-tostado-com-azeite-alho-e-salsa-dulcesol-753847.html
 1010209,papa de aveia com chocolate branco e coco go active,https://www.pingodoce.pt/home/produtos/alternativas-alimentares/nutricao-desportiva/cereais-e-preparados/papa-de-aveia-com-chocolate-branco-e-coco-go-active-1010209.html
+967352,papa de aveia com manteiga de amendoa pingo doce,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/sobremesas/papa-de-aveia-com-manteiga-de-amendoa-pingo-doce-967352.html
 1010208,papa de aveia com manteiga de amendoim go active,https://www.pingodoce.pt/home/produtos/alternativas-alimentares/nutricao-desportiva/cereais-e-preparados/papa-de-aveia-com-manteiga-de-amendoim-go-active-1010208.html
 703449,papa de cereais sinlac nestle,https://www.pingodoce.pt/home/produtos/parafarmacia/bebe-e-crianca/alimentacao/papa-de-cereais-sinlac-nestle-703449.html
 1005221,papa infantil farinha de trigo nao lactea pingo doce,https://www.pingodoce.pt/home/produtos/bebe-e-crianca/alimentacao/papas-e-refeicoes/papa-infantil-farinha-de-trigo-nao-lactea-pingo-doce-1005221.html
@@ -11480,7 +11482,6 @@ product_id,name,url
 331970,pasta de dentes herbal original colgate,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/pastas-de-dentes/pasta-de-dentes-herbal-original-colgate-331970.html
 932792,pasta de dentes herbal pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/pasta-de-dentes-herbal-pingo-doce-932792.html
 985518,pasta de dentes herbal pingo doce,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/pastas-de-dentes/pasta-de-dentes-herbal-pingo-doce-985518.html
-866778,pasta de dentes infantil +6 anos pingo doce,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/pastas-de-dentes/pasta-de-dentes-infantil-%2B6-anos-pingo-doce-866778.html
 1016157,pasta de dentes infantil +6 meses cuida bebe,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/infantil/pasta-de-dentes-infantil-%2B6-meses-cuida-bebe-1016157.html
 603381,pasta de dentes infantil dentes de leite +3 anos aquafresh,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/pastas-de-dentes/pasta-de-dentes-infantil-dentes-de-leite-%2B3-anos-aquafresh-603381.html
 1011813,pasta de dentes infantil harry potter colgate,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-oral/infantil/pasta-de-dentes-infantil-harry-potter-colgate-1011813.html
@@ -11603,7 +11604,6 @@ product_id,name,url
 1003651,pastilhas elasticas bubbleming orbit,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/pastilhas-elasticas-bubbleming-orbit-1003651.html
 990081,pastilhas elasticas bubblemint trident,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/pastilhas-elasticas-bubblemint-trident-990081.html
 629138,pastilhas elasticas de canela chiclets,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/pastilhas-elasticas-de-canela-chiclets-629138.html
-990230,pastilhas elasticas de canela chiclets,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/pastilhas-elasticas-de-canela-chiclets-990230.html
 866487,pastilhas elasticas de cola bubaloo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/pastilhas-elasticas-de-cola-bubaloo-866487.html
 865403,pastilhas elasticas de morango bubaloo,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/pastilhas-elasticas-de-morango-bubaloo-865403.html
 745616,pastilhas elasticas de morango chiclets,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/rebucados-pastilhas-e-chupas/pastilhas-elasticas-de-morango-chiclets-745616.html
@@ -11743,6 +11743,7 @@ product_id,name,url
 959035,penne a carbonara comida fresca,https://www.pingodoce.pt/home/produtos/take-away/prato-principal-e-acompanhamento/penne-a-carbonara-comida-fresca-959035.html
 1006687,penne de frango e molho de ervas congelado comida fresca,https://www.pingodoce.pt/home/produtos/congelados/refeicoes-e-salgados/comida-fresca---refeicoes-congeladas/penne-de-frango-e-molho-de-ervas-congelado-comida-fresca-1006687.html
 1008669,pense e fique rico napoleon hill,https://www.pingodoce.pt/home/produtos/livraria-e-papelaria/livraria/bem-estar-e-lazer/pense-e-fique-rico-napoleon-hill-1008669.html
+925492,penso higienico classico com abas pingo doce,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-intima/pensos-higienicos/penso-higienico-classico-com-abas-pingo-doce-925492.html
 4894,pensos classicos hansaplast,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cuidados-de-saude/primeiros-socorros/pensos-classicos-hansaplast-4894.html
 891790,pensos diarios aloe vera carefree,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-intima/pensos-higienicos/pensos-diarios-aloe-vera-carefree-891790.html
 878218,pensos diarios aloe vera pingo doce,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/higiene-intima/pensos-higienicos/pensos-diarios-aloe-vera-pingo-doce-878218.html
@@ -12033,6 +12034,7 @@ product_id,name,url
 969634,pistachios torrados com sal pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/batatas-fritas-snacks-e-frutos-secos/frutos-secos-e-desidratados/pistachios-torrados-com-sal-pingo-doce-969634.html
 882117,pistachios torrados com sal seeberger,https://www.pingodoce.pt/home/produtos/mercearia/batatas-fritas-snacks-e-frutos-secos/frutos-secos-e-desidratados/pistachios-torrados-com-sal-seeberger-882117.html
 980641,pistachios torrados sem sal pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/batatas-fritas-snacks-e-frutos-secos/frutos-secos-e-desidratados/pistachios-torrados-sem-sal-pingo-doce-980641.html
+1013181,pitaia vermelha polpa roxa embalada nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/pitaia-vermelha-polpa-roxa-embalada-nossa-fruta-e-legumes-1013181.html
 818857,pitaya amarela nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/frutas/uvas-kiwi-e-frutos-tropicais/pitaya-amarela-nossa-fruta-e-legumes-818857.html
 976233,pizza atum e bacon pingo doce,https://www.pingodoce.pt/home/produtos/take-away/pizzas/pizza-atum-e-bacon-pingo-doce-976233.html
 993092,pizza bella napoli fiambre & cogumelo buitoni,https://www.pingodoce.pt/home/produtos/congelados/refeicoes-e-salgados/pizzas-congeladas/pizza-bella-napoli-fiambre-%26-cogumelo-buitoni-993092.html
@@ -12217,6 +12219,7 @@ product_id,name,url
 970730,pre champo fructis adeus danos 200ml garnier,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/pre-champo-fructis-adeus-danos-200ml-garnier-970730.html
 970421,pre champo fructis metodo caracois garnier,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cabelo/champo/pre-champo-fructis-metodo-caracois-garnier-970421.html
 925034,pre lavagem em spray tira gorduras vanish,https://www.pingodoce.pt/home/produtos/limpeza/roupa/aditivos-e--acessorios-para-roupa/pre-lavagem-em-spray-tira-gorduras-vanish-925034.html
+1001543,pre lavagem em spray tira nodoas pack 2 vanish,https://www.pingodoce.pt/home/produtos/limpeza/roupa/aditivos-e--acessorios-para-roupa/pre-lavagem-em-spray-tira-nodoas-pack-2-vanish-1001543.html
 852047,pre lavagem em spray vanish,https://www.pingodoce.pt/home/produtos/limpeza/roupa/aditivos-e--acessorios-para-roupa/pre-lavagem-em-spray-vanish-852047.html
 44149,pregado fresco nacional pd pingo doce,https://www.pingodoce.pt/home/produtos/peixaria/peixe/peixe-de-aquacultura/pregado-fresco-nacional-pd-pingo-doce-44149.html
 962941,preparado arroz de tamboril congelado nossa peixaria,https://www.pingodoce.pt/home/produtos/congelados/refeicoes-e-salgados/refeicoes-congeladas/preparado-arroz-de-tamboril-congelado-nossa-peixaria-962941.html
@@ -12424,7 +12427,6 @@ product_id,name,url
 29047,pudim de chocolate boca doce,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/preparados-para-bolos-e-sobremesas/pudim-de-chocolate-boca-doce-29047.html
 993314,pudim de coco alsa,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/preparados-para-bolos-e-sobremesas/pudim-de-coco-alsa-993314.html
 958816,pudim de gemas nossa padaria,https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pastelaria/sobremesas-familiares/pudim-de-gemas-nossa-padaria-958816.html
-818870,pudim de laranja royal,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/preparados-para-bolos-e-sobremesas/pudim-de-laranja-royal-818870.html
 993766,pudim de leite condensado familiar comida fresca,https://www.pingodoce.pt/home/produtos/take-away/sobremesas-take-away/pudim-de-leite-condensado-familiar-comida-fresca-993766.html
 104833,pudim de morango boca doce,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/preparados-para-bolos-e-sobremesas/pudim-de-morango-boca-doce-104833.html
 257848,pudim de ovos familiar comida fresca,https://www.pingodoce.pt/home/produtos/take-away/sobremesas-take-away/pudim-de-ovos-familiar-comida-fresca-257848.html
@@ -12804,7 +12806,6 @@ product_id,name,url
 980783,racao humida para gato de frango kitty,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/kitty/racao-humida-para-gato-de-frango-kitty-980783.html
 963243,racao mini para cao adulto grainfree purina one,https://www.pingodoce.pt/home/produtos/animais/cao/comida-seca-cao/racao-mini-para-cao-adulto-grainfree-purina-one-963243.html
 963251,racao para gato adulto esterilizado vaca felix,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/racao-para-gato-adulto-esterilizado-vaca-felix-963251.html
-414238,racao para gato adulto frango felix,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/racao-para-gato-adulto-frango-felix-414238.html
 480710,racao para gato indoor com peru purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/racao-para-gato-indoor-com-peru-purina-one-480710.html
 891091,racao para gato purina one senior 11+ purina one,https://www.pingodoce.pt/home/produtos/animais/gato/comida-seca-gato/racao-para-gato-purina-one-senior-11%2B-purina-one-891091.html
 968742,racao seca para gato cocktail peixe kitty,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/kitty/racao-seca-para-gato-cocktail-peixe-kitty-968742.html
@@ -12869,7 +12870,6 @@ product_id,name,url
 981698,recarga ambientador difusor active fresh baunilha air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-difusor-active-fresh-baunilha-air-wick-981698.html
 953508,recarga ambientador difusor active fresh jasmim air wick,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/recarga-ambientador-difusor-active-fresh-jasmim-air-wick-953508.html
 953511,recarga ambientador difusor active fresh jasmim air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-difusor-active-fresh-jasmim-air-wick-953511.html
-967005,recarga ambientador difusor freshmatic apple crumble air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-difusor-freshmatic-apple-crumble-air-wick-967005.html
 953176,recarga ambientador difusor lavanda air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-difusor-lavanda-air-wick-953176.html
 942289,recarga ambientador electrico 3volution tatami do japao ambi pur,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-electrico-3volution-tatami-do-japao-ambi-pur-942289.html
 665113,recarga ambientador electrico lavanda e camomila air wick,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/recarga-ambientador-electrico-lavanda-e-camomila-air-wick-665113.html
@@ -12894,6 +12894,7 @@ product_id,name,url
 909469,recarga ambientador eletrico white bouquet air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-eletrico-white-bouquet-air-wick-909469.html
 999189,recarga ambientador eletrico winter berries glade,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-eletrico-winter-berries-glade-999189.html
 860832,recarga ambientador essencial mist explosao citrica air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-essencial-mist-explosao-citrica-air-wick-860832.html
+953177,recarga ambientador essential & white bouquet pack 3 air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-essential-%26-white-bouquet-pack-3-air-wick-953177.html
 862530,recarga ambientador essential mist lavanda air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-essential-mist-lavanda-air-wick-862530.html
 959856,recarga ambientador freshmatic delicias de verao e satin & moon air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-freshmatic-delicias-de-verao-e-satin-%26-moon-air-wick-959856.html
 768995,recarga ambientador freshmatic oasis turquesa air wick,https://www.pingodoce.pt/home/produtos/casa-e-eletrodomesticos/ambientadores-e-velas/ambientadores/recarga-ambientador-freshmatic-oasis-turquesa-air-wick-768995.html
@@ -12916,7 +12917,6 @@ product_id,name,url
 882219,recarga de laminas fusion 5 gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-fusion-5-gillette-882219.html
 908429,recarga de laminas fusion gillette gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-fusion-gillette-gillette-908429.html
 925035,recarga de laminas hybrid flex 5 bic,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-hybrid-flex-5-bic-925035.html
-925534,recarga de laminas king c. para maquina duplo gume gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-king-c.-para-maquina-duplo-gume-gillette-925534.html
 969939,recarga de laminas labs gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-labs-gillette-969939.html
 803306,recarga de laminas mach3 gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-mach3-gillette-803306.html
 925062,recarga de laminas mach3 gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-mach3-gillette-925062.html
@@ -12925,6 +12925,7 @@ product_id,name,url
 986373,recarga de laminas proshield gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-proshield-gillette-986373.html
 973953,recarga de laminas sensor excel gillette,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/homem/barba/recarga-de-laminas-sensor-excel-gillette-973953.html
 911445,recarga de laminas venus basic (3+1) venus,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/depilatorios/recarga-de-laminas-venus-basic-%283%2B1%29-venus-911445.html
+987582,recarga de laminas venus comfortglide spa breeze venus,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/depilatorios/recarga-de-laminas-venus-comfortglide-spa-breeze-venus-987582.html
 925695,recarga de laminas venus comfortglide sugarberry venus,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/depilatorios/recarga-de-laminas-venus-comfortglide-sugarberry-venus-925695.html
 939676,recarga de laminas venus deluxe smooth swirl venus,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/depilatorios/recarga-de-laminas-venus-deluxe-smooth-swirl-venus-939676.html
 939677,recarga de laminas venus smooth sensitive venus,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/corpo/depilatorios/recarga-de-laminas-venus-smooth-sensitive-venus-939677.html
@@ -13476,6 +13477,7 @@ product_id,name,url
 10352,sal fino vatel,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-fino-vatel-10352.html
 991420,sal gema grosso rosa saldoro,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-gema-grosso-rosa-saldoro-991420.html
 991421,sal gema grosso saldoro,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-gema-grosso-saldoro-991421.html
+980559,sal grosso iodado dos himalaias origens bio,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-grosso-iodado-dos-himalaias-origens-bio-980559.html
 1960,sal grosso pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-grosso-pingo-doce-1960.html
 10368,sal grosso vatel,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-grosso-vatel-10368.html
 858633,sal iodado pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/sal/sal-iodado-pingo-doce-858633.html
@@ -14078,7 +14080,6 @@ product_id,name,url
 857852,snack para cao sticks com vaca vitakraft,https://www.pingodoce.pt/home/produtos/animais/cao/snacks-cao/snack-para-cao-sticks-com-vaca-vitakraft-857852.html
 824092,snack para cao sticks sabor a bufalo purina adventuros,https://www.pingodoce.pt/home/produtos/animais/cao/snacks-cao/snack-para-cao-sticks-sabor-a-bufalo-purina-adventuros-824092.html
 976531,snack para cao stikies com frango vitakraft,https://www.pingodoce.pt/home/produtos/animais/cao/snacks-cao/snack-para-cao-stikies-com-frango-vitakraft-976531.html
-976530,snack para cao stikies com vaca vitakraft,https://www.pingodoce.pt/home/produtos/animais/cao/snacks-cao/snack-para-cao-stikies-com-vaca-vitakraft-976530.html
 824093,snack para cao strips sabor a veado purina adventuros,https://www.pingodoce.pt/home/produtos/animais/cao/snacks-cao/snack-para-cao-strips-sabor-a-veado-purina-adventuros-824093.html
 1017866,snack para cao sushi activpet,https://www.pingodoce.pt/home/produtos/animais/cao/snacks-cao/snack-para-cao-sushi-activpet-1017866.html
 845654,snack para cao tasty minis sabor a frango e pato pedigree,https://www.pingodoce.pt/home/produtos/animais/cao/snacks-cao/snack-para-cao-tasty-minis-sabor-a-frango-e-pato-pedigree-845654.html
@@ -14264,7 +14265,6 @@ product_id,name,url
 580870,soro fisiologico monodoses corine de farme,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cuidados-de-saude/primeiros-socorros/soro-fisiologico-monodoses-corine-de-farme-580870.html
 977882,soro fisiologico monodoses cuida bebe,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cuidados-de-saude/primeiros-socorros/soro-fisiologico-monodoses-cuida-bebe-977882.html
 644116,soro fisiologico pingo doce,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cuidados-de-saude/primeiros-socorros/soro-fisiologico-pingo-doce-644116.html
-986750,soro fisiologico pingo doce,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/cuidados-de-saude/primeiros-socorros/soro-fisiologico-pingo-doce-986750.html
 936879,soro natural para bebe uriage,https://www.pingodoce.pt/home/produtos/parafarmacia/saude/nariz-e-garganta/soro-natural-para-bebe-uriage-936879.html
 667837,sortido amendoas de chocolate bell's,https://www.pingodoce.pt/home/produtos/pascoa/amendoas/sortido-amendoas-de-chocolate-bell%27s-667837.html
 874242,sortido bolachas de manteiga butter cookies pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/biscoitos-e-sortidos/sortido-bolachas-de-manteiga-butter-cookies-pingo-doce-874242.html
@@ -14613,6 +14613,7 @@ product_id,name,url
 1010853,suspiros ao sol julia quinn,https://www.pingodoce.pt/home/produtos/livraria-e-papelaria/livraria/literatura/suspiros-ao-sol-julia-quinn-1010853.html
 1004479,tablete chocolate fina magnetic 100g magnetic,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/tablete-chocolate-fina-magnetic-100g-magnetic-1004479.html
 1006853,tablete de chocolate 70% cacau e macadamia caramelizada regina,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-70%25-cacau-e-macadamia-caramelizada-regina-1006853.html
+1006701,tablete de chocolate 70% cacau regina,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-70%25-cacau-regina-1006701.html
 982414,tablete de chocolate biiig amendoim pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-biiig-amendoim-pingo-doce-982414.html
 982413,tablete de chocolate biiig biscuit pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-biiig-biscuit-pingo-doce-982413.html
 982412,tablete de chocolate biiig cookie pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-biiig-cookie-pingo-doce-982412.html
@@ -14657,7 +14658,9 @@ product_id,name,url
 850138,tablete de chocolate daim milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-daim-milka-850138.html
 861794,tablete de chocolate de leite com amendoas e caramelo milka,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-de-leite-com-amendoas-e-caramelo-milka-861794.html
 940567,tablete de chocolate de leite com amendoas inteiras pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/tablete-de-chocolate-de-leite-com-amendoas-inteiras-pingo-doce-940567.html
+1015973,tablete de chocolate de leite com amendoas sem acucar pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-de-leite-com-amendoas-sem-acucar-pingo-doce-1015973.html
 755683,tablete de chocolate de leite com amendoas sem acucar pura vida,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-de-leite-com-amendoas-sem-acucar-pura-vida-755683.html
+1015512,tablete de chocolate de leite com amendoas sem lactose pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-de-leite-com-amendoas-sem-lactose-pingo-doce-1015512.html
 994228,tablete de chocolate de leite com amendoim moments nestle,https://www.pingodoce.pt/home/produtos/promocoes/poupe-esta-semana/tablete-de-chocolate-de-leite-com-amendoim-moments-nestle-994228.html
 733809,tablete de chocolate de leite com aroma a ananas regina,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-de-leite-com-aroma-a-ananas-regina-733809.html
 941521,tablete de chocolate de leite com avelas inteiras pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-de-leite-com-avelas-inteiras-pingo-doce-941521.html
@@ -14748,10 +14751,12 @@ product_id,name,url
 755684,tablete de chocolate negro sem acucar pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-negro-sem-acucar-pingo-doce-755684.html
 868451,tablete de chocolate negro suave com caramelo e sal marinho lindt,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-negro-suave-com-caramelo-e-sal-marinho-lindt-868451.html
 925445,tablete de chocolate negro suave excellence 70% cacau lindt,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-negro-suave-excellence-70%25-cacau-lindt-925445.html
+1001059,tablete de chocolate para culinaria 52% cacau pantagruel,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/cacau-e-chocolate-de-culinaria/tablete-de-chocolate-para-culinaria-52%25-cacau-pantagruel-1001059.html
 1001060,tablete de chocolate para culinaria 70% cacau pantagruel,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/cacau-e-chocolate-de-culinaria/tablete-de-chocolate-para-culinaria-70%25-cacau-pantagruel-1001060.html
 878891,tablete de chocolate para culinaria 70% cacau pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/cacau-e-chocolate-de-culinaria/tablete-de-chocolate-para-culinaria-70%25-cacau-pingo-doce-878891.html
 538028,tablete de chocolate para culinaria pantagruel,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/cacau-e-chocolate-de-culinaria/tablete-de-chocolate-para-culinaria-pantagruel-538028.html
 940527,tablete de chocolate para culinaria pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/sobremesas/cacau-e-chocolate-de-culinaria/tablete-de-chocolate-para-culinaria-pingo-doce-940527.html
+1015974,tablete de chocolate preto 70% cacau sem acucares adicionados pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-preto-70%25-cacau-sem-acucares-adicionados-pingo-doce-1015974.html
 992615,tablete de chocolate preto 72% cacau pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-preto-72%25-cacau-pingo-doce-992615.html
 1007934,tablete de chocolate preto com laranja e amendoas pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-preto-com-laranja-e-amendoas-pingo-doce-1007934.html
 1001121,tablete de chocolate preto pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/chocolates-e-guloseimas/tabletes-de-chocolate/tablete-de-chocolate-preto-pingo-doce-1001121.html
@@ -15060,6 +15065,7 @@ product_id,name,url
 999335,tomilho em folha dani,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/tomilho-em-folha-dani-999335.html
 813488,tomilho em folha frasco pingo doce,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/pingo-doce/tomilho-em-folha-frasco-pingo-doce-813488.html
 943745,tomilho em folha saqueta margao,https://www.pingodoce.pt/home/produtos/mercearia/temperos-e-molhos/especiarias-e-ervas-aromaticas/tomilho-em-folha-saqueta-margao-943745.html
+372837,tomilho fresco embalado nossa fruta e legumes,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/tomilho-fresco-embalado-nossa-fruta-e-legumes-372837.html
 320045,tomilho fresco pingo doce,https://www.pingodoce.pt/home/produtos/frutas-e-vegetais/ervas-aromaticas-frescas/tomilho-fresco-pingo-doce-320045.html
 864767,tonico de limpeza be beauty,https://www.pingodoce.pt/home/produtos/as-nossas-marcas/be-beauty/tonico-de-limpeza-be-beauty-864767.html
 993424,tonico de limpeza be beauty,https://www.pingodoce.pt/home/produtos/higiene-pessoal-e-beleza/rosto/limpeza-da-pele/tonico-de-limpeza-be-beauty-993424.html
@@ -15300,7 +15306,6 @@ product_id,name,url
 999073,vazia de vitelao pingo doce,https://www.pingodoce.pt/home/produtos/talho/vitela-vitelao-e-bovino/vitela-e-vitelao%E2%80%8B/vazia-de-vitelao-pingo-doce-999073.html
 1000009,vegan protein sabor chocolate e avela prozis,https://www.pingodoce.pt/home/produtos/alternativas-alimentares/nutricao-desportiva/snacks-e-barras/vegan-protein-sabor-chocolate-e-avela-prozis-1000009.html
 965414,vegegurte coco e caramelo salgado alpro,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-de-base-vegetal%E2%80%8B/vegegurte-coco-e-caramelo-salgado-alpro-965414.html
-992916,vegegurte coco e framboesa pack 4 andros,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-de-base-vegetal%E2%80%8B/vegegurte-coco-e-framboesa-pack-4-andros-992916.html
 887558,vegegurte coco e morango pack 4 andros,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-de-base-vegetal%E2%80%8B/vegegurte-coco-e-morango-pack-4-andros-887558.html
 992915,vegegurte coco e pessego pack 4 andros,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-de-base-vegetal%E2%80%8B/vegegurte-coco-e-pessego-pack-4-andros-992915.html
 965336,vegegurte coco e stracciatella alpro,https://www.pingodoce.pt/home/produtos/iogurtes-e-sobremesas/iogurtes/iogurtes-de-base-vegetal%E2%80%8B/vegegurte-coco-e-stracciatella-alpro-965336.html
@@ -15725,6 +15730,7 @@ product_id,name,url
 955059,vinho rose alentejo vinha marines grande escolha vinha marines,https://www.pingodoce.pt/home/produtos/vinhos/vinho-rose/vinho-rose-alentejo-vinha-marines-grande-escolha-vinha-marines-955059.html
 889207,vinho rose bairrada marques de marialva marques de marialva,https://www.pingodoce.pt/home/produtos/vinhos/vinho-rose/vinho-rose-bairrada-marques-de-marialva-marques-de-marialva-889207.html
 902459,vinho rose beira interior monte cascas bio monte cascas,https://www.pingodoce.pt/home/produtos/vinhos/vinho-rose/vinho-rose-beira-interior-monte-cascas-bio-monte-cascas-902459.html
+1011023,vinho rose biologico alentejo esporao colheita esporao,https://www.pingodoce.pt/home/produtos/vinhos/vinho-rose/vinho-rose-biologico-alentejo-esporao-colheita-esporao-1011023.html
 619715,vinho rose casal garcia casal garcia,https://www.pingodoce.pt/home/produtos/vinhos/vinho-rose/vinho-rose-casal-garcia-casal-garcia-619715.html
 64903,vinho rose casal mendes casal mendes,https://www.pingodoce.pt/home/produtos/vinhos/vinho-rose/vinho-rose-casal-mendes-casal-mendes-64903.html
 959969,vinho rose dao americo naco dop reserva naco,https://www.pingodoce.pt/home/produtos/vinhos/vinho-rose/vinho-rose-dao-americo-naco-dop-reserva-naco-959969.html
@@ -16042,6 +16048,7 @@ product_id,name,url
 59337,vinho tinto alentejo vila santa reserva vila santa,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-vila-santa-reserva-vila-santa-59337.html
 951670,vinho tinto alentejo vila santa reserva conjunto vila santa,https://www.pingodoce.pt/home/produtos/natal-e-ano-novo/garrafeira/vinho-tinto-alentejo-vila%E2%80%AFsanta-reserva-conjunto-vila-santa-951670.html
 858145,vinho tinto alentejo vinha do mouro vinha do mouro,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-vinha-do-mouro-vinha-do-mouro-858145.html
+775641,vinho tinto alentejo vinha maria ana vinha maria ana,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-vinha-maria-ana-vinha-maria-ana-775641.html
 943717,vinho tinto alentejo vinha marines grande escolha vinha marines,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-vinha-marines-grande-escolha-vinha-marines-943717.html
 882407,vinho tinto alentejo vinhas d'el rei reserva vinhas d'el rei,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-vinhas-d%27el-rei-reserva-vinhas-d%27el-rei-882407.html
 882404,vinho tinto alentejo vinhas d'el rei vinhas d'el rei,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-alentejo-vinhas-d%27el-rei-vinhas-d%27el-rei-882404.html
@@ -16081,6 +16088,7 @@ product_id,name,url
 882334,vinho tinto da beira interior quinta dos termos reserva quinta dos termos,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-da-beira-interior-quinta-dos-termos-reserva-quinta-dos-termos-882334.html
 942043,vinho tinto da beira interior quinta dos termos vinhas velhas quinta dos termos,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-da-beira-interior-quinta-dos-termos-vinhas-velhas-quinta-dos-termos-942043.html
 948298,vinho tinto da beira interior ribeira de aguiar ribeira de aguiar,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-da-beira-interior-ribeira-de-aguiar-ribeira-de-aguiar-948298.html
+928235,vinho tinto da beiras interior convento marialva convento de marialva,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-da-beiras-interior-convento-marialva-convento-de-marialva-928235.html
 828498,vinho tinto dao adega de silgueiros adega de silgueiros,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-dao-adega-de-silgueiros-adega-de-silgueiros-828498.html
 967014,vinho tinto dao adegas de silgueiros adega de silgueiros,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-dao-adegas-de-silgueiros-adega-de-silgueiros-967014.html
 927295,vinho tinto dao alfrocheiro quinta de lemos,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-dao-alfrocheiro-quinta-de-lemos-927295.html
@@ -16184,7 +16192,6 @@ product_id,name,url
 845183,vinho tinto douro la rosa grande reserva quinta de la rosa,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-la-rosa-grande-reserva-quinta-de-la-rosa-845183.html
 936343,vinho tinto douro lavradores de feitoria estrada touriga franca reserva estrada,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-lavradores-de-feitoria-estrada-touriga-franca-reserva-estrada-936343.html
 949942,vinho tinto douro linhas tortas grande escolha reserva linhas tortas,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-linhas-tortas-grande-escolha-reserva-linhas-tortas-949942.html
-843413,vinho tinto douro linhas tortas linhas tortas,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-linhas-tortas-linhas-tortas-843413.html
 766224,vinho tinto douro linhas tortas reserva linhas tortas,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-linhas-tortas-reserva-linhas-tortas-766224.html
 935121,vinho tinto douro linhas tortas superior linhas tortas,https://www.pingodoce.pt/home/produtos/vinhos/vinho-tinto/vinho-tinto-douro-linhas-tortas-superior-linhas-tortas-935121.html
 917119,vinho tinto douro linhas tortas reserva conjunto linhas tortas,https://www.pingodoce.pt/home/produtos/natal-e-ano-novo/garrafeira/vinho-tinto-douro-linhas%E2%80%AFtortas-reserva-conjunto-linhas-tortas-917119.html
@@ -16650,7 +16657,9 @@ product_id,name,url
 1011744,waffer com recheio de leite e avelas pack 4 pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/waffer-com-recheio-de-leite-e-avelas-pack-4-pingo-doce-1011744.html
 990305,waffer xxlcom chocolate de leite e avela pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/bolachas-wafers/waffer-xxlcom-chocolate-de-leite-e-avela-pingo-doce-990305.html
 999256,waffles acucarados belgofre,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/waffles-acucarados-belgofre-999256.html
+1019503,waffles acucarados embalados pingo doce,https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pastelaria/biscoitos%E2%80%8B/waffles-acucarados-embalados-pingo-doce-1019503.html
 999257,waffles de chocolate belgofre,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/waffles-de-chocolate-belgofre-999257.html
+1019504,waffles de chocolate embalados pingo doce,https://www.pingodoce.pt/home/produtos/padaria-e-pastelaria/pastelaria/biscoitos%E2%80%8B/waffles-de-chocolate-embalados-pingo-doce-1019504.html
 754987,waffles pingo doce,https://www.pingodoce.pt/home/produtos/mercearia/pao-e-bolos-embalados/bolos-e-tortas/waffles-pingo-doce-754987.html
 1011996,waffles recheados com chocolate pingo doce,https://www.pingodoce.pt/home/produtos/bolachas-cereais-e-guloseimas/bolachas-e-biscoitos/pepitas-recheadas-e-cobertas/waffles-recheados-com-chocolate-pingo-doce-1011996.html
 943326,whisky 12 anos grant's grant's,https://www.pingodoce.pt/home/produtos/espirituosas/whisky/whisky-12-anos-grant%27s-grant%27s-943326.html
