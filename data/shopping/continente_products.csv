@@ -7,6 +7,7 @@ item,product_id,name,url,decision
 ^granola,7306184,granola amendoas crocantes rude health,https://www.continente.pt/produto/granola-amendoas-crocantes-rude-health-7306184.html,accepted
 ^granola,8968639,granola amendoim crunch fuel 10k,https://www.continente.pt/produto/granola-amendoim-crunch-fuel-10k-8968639.html,accepted
 ^granola,5931707,granola arandos e sementes de abobora fitness,https://www.continente.pt/produto/granola-arandos-e-sementes-de-abobora-fitness-5931707.html,accepted
+^granola,8885529,granola aveia cacau e chia sem adicao de acucar continente equilibrio,https://www.continente.pt/produto/granola-aveia-cacau-e-chia-sem-adicao-de-acucar-continente-equilibrio-8885529.html,accepted
 ^granola,7755054,granola aveia cacau e proteina de ervilha sport simple,https://www.continente.pt/produto/granola-aveia-cacau-e-proteina-de-ervilha-sport-simple-7755054.html,accepted
 ^granola,5772641,granola aveia com chocolate cruesli quaker,https://www.continente.pt/produto/granola-aveia-com-chocolate-cruesli-quaker-5772641.html,accepted
 ^granola,5772642,granola aveia com frutos secos cruesli quaker,https://www.continente.pt/produto/granola-aveia-com-frutos-secos-cruesli-quaker-5772642.html,accepted
@@ -22,8 +23,6 @@ item,product_id,name,url,decision
 ^granola,6984678,granola chocolate origens bio,https://www.continente.pt/produto/granola-chocolate-origens-bio-6984678.html,accepted
 ^granola,7443668,granola chocolate rude health,https://www.continente.pt/produto/granola-chocolate-rude-health-7443668.html,accepted
 ^granola,8484478,granola chocolate salgado nacional,https://www.continente.pt/produto/granola-chocolate-salgado-nacional-8484478.html,accepted
-^granola,7132080,granola chocolate seara,https://www.continente.pt/produto/granola-chocolate-seara-7132080.html,accepted
-^granola,8372509,granola chocolate sem acucar why foods,https://www.continente.pt/produto/granola-chocolate-sem-acucar-why-foods-8372509.html,accepted
 ^granola,7131363,granola coco e goji origens bio,https://www.continente.pt/produto/granola-coco-e-goji-origens-bio-7131363.html,accepted
 ^granola,8372541,granola cookies sem acucar why foods,https://www.continente.pt/produto/granola-cookies-sem-acucar-why-foods-8372541.html,accepted
 ^granola,8961973,granola crunchy com sementes e avelas nolita,https://www.continente.pt/produto/granola-crunchy-com-sementes-e-avelas-nolita-8961973.html,accepted
@@ -31,14 +30,16 @@ item,product_id,name,url,decision
 ^granola,6938793,granola frutos secos cem porcento,https://www.continente.pt/produto/granola-frutos-secos-cem-porcento-6938793.html,accepted
 ^granola,8843156,granola frutos secos e sementes kelloggs,https://www.continente.pt/produto/granola-frutos-secos-e-sementes-kelloggs-8843156.html,accepted
 ^granola,8484477,granola frutos secos e sementes nacional,https://www.continente.pt/produto/granola-frutos-secos-e-sementes-nacional-8484477.html,accepted
-^granola,6938780,granola frutos vermelhos cem porcento,https://www.continente.pt/produto/granola-frutos-vermelhos-cem-porcento-6938780.html,accepted
+^granola,8885455,granola frutos secos sem adicao de acucar continente equilibrio,https://www.continente.pt/produto/granola-frutos-secos-sem-adicao-de-acucar-continente-equilibrio-8885455.html,accepted
 ^granola,5515856,granola frutos vermelhos cem porcento,https://www.continente.pt/produto/granola-frutos-vermelhos-cem-porcento-5515856.html,accepted
+^granola,6938780,granola frutos vermelhos cem porcento,https://www.continente.pt/produto/granola-frutos-vermelhos-cem-porcento-6938780.html,accepted
 ^granola,8967521,granola frutos vermelhos fuel 10k,https://www.continente.pt/produto/granola-frutos-vermelhos-fuel-10k-8967521.html,accepted
 ^granola,7443667,granola frutos vermelhos organica rude health,https://www.continente.pt/produto/granola-frutos-vermelhos-organica-rude-health-7443667.html,accepted
 ^granola,6984708,granola frutos vermelhos origens bio,https://www.continente.pt/produto/granola-frutos-vermelhos-origens-bio-6984708.html,accepted
 ^granola,8014496,granola frutos vermelhos salutem,https://www.continente.pt/produto/granola-frutos-vermelhos-salutem-8014496.html,accepted
 ^granola,8014736,granola integral sementes e frutos secos salutem,https://www.continente.pt/produto/granola-integral-sementes-e-frutos-secos-salutem-8014736.html,accepted
 ^granola,5895715,granola krunchy de avela  e chocolate negro barnhouse,https://www.continente.pt/produto/granola-krunchy-de-avela--e-chocolate-negro-barnhouse-5895715.html,accepted
+^granola,8885530,granola maca e coco sem adicao de acucar continente equilibrio,https://www.continente.pt/produto/granola-maca-e-coco-sem-adicao-de-acucar-continente-equilibrio-8885530.html,accepted
 ^granola,8961975,granola nutty com sementes e cajus nolita,https://www.continente.pt/produto/granola-nutty-com-sementes-e-cajus-nolita-8961975.html,accepted
 ^granola,7394720,granola original sem gluten cem porcento,https://www.continente.pt/produto/granola-original-sem-gluten-cem-porcento-7394720.html,accepted
 ^granola,7394711,granola proteica cem porcento,https://www.continente.pt/produto/granola-proteica-cem-porcento-7394711.html,accepted
@@ -125,6 +126,8 @@ massa espirais,2003334,massa espirais fusilli tricolor milaneza,https://www.cont
 massa espirais,8897015,massa espirais fusilli tricolor sem gluten milaneza,https://www.continente.pt/produto/massa-espirais-fusilli-tricolor-sem-gluten-milaneza-8897015.html,accepted
 massa espirais,8156329,massa espirais pack poupanca continente,https://www.continente.pt/produto/massa-espirais-pack-poupanca-continente-8156329.html,accepted
 ovos class,7812059,ovos biologicos frescos classe m l continente bio,https://www.continente.pt/produto/ovos-biologicos-frescos-classe-m-l-continente-bio-7812059.html,accepted
+ovos class,6849096,ovos classe l superovo 1dz,https://www.continente.pt/produto/ovos-classe-l-superovo-1dz-6849096.html,accepted
+ovos class,4922203,ovos classe m casa do aido,https://www.continente.pt/produto/ovos-classe-m-casa-do-aido-4922203.html,accepted
 ovos class,7377516,ovos classe m l matinados,https://www.continente.pt/produto/ovos-classe-m-l-matinados-7377516.html,accepted
 ovos class,7696303,ovos classe m l ruby zezerovo,https://www.continente.pt/produto/ovos-classe-m-l-ruby-zezerovo-7696303.html,accepted
 ovos class,6637068,ovos classe m superovo 1dz,https://www.continente.pt/produto/ovos-classe-m-superovo-1dz-6637068.html,accepted
@@ -137,7 +140,6 @@ ovos class,7066777,ovos de solo classe l continente,https://www.continente.pt/pr
 ovos class,6455492,ovos de solo classe l continente,https://www.continente.pt/produto/ovos-de-solo-classe-l-continente-6455492.html,accepted
 ovos class,7284496,ovos de solo classe m continente,https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-7284496.html,accepted
 ovos class,6455524,ovos de solo classe m continente,https://www.continente.pt/produto/ovos-de-solo-classe-m-continente-6455524.html,accepted
-ovos class,7725153,ovos de solo classe m l continente,https://www.continente.pt/produto/ovos-de-solo-classe-m-l-continente-7725153.html,accepted
 ovos class,7109807,ovos de solo classe m l superovo,https://www.continente.pt/produto/ovos-de-solo-classe-m-l-superovo-7109807.html,accepted
 ovos class,6903441,ovos de solo classe s continente,https://www.continente.pt/produto/ovos-de-solo-classe-s-continente-6903441.html,accepted
 ovos class,6903601,ovos de solo classe xl continente,https://www.continente.pt/produto/ovos-de-solo-classe-xl-continente-6903601.html,accepted
@@ -157,7 +159,7 @@ polpa de tomate,4905303,polpa de tomate continente,https://www.continente.pt/pro
 polpa de tomate,6498403,polpa de tomate continente,https://www.continente.pt/produto/polpa-de-tomate-continente-6498403.html,accepted
 polpa de tomate,8717894,polpa de tomate guloso,https://www.continente.pt/produto/polpa-de-tomate-guloso-8717894.html,accepted
 polpa de tomate,2114797,polpa de tomate guloso,https://www.continente.pt/produto/polpa-de-tomate-guloso-2114797.html,accepted
-polpa de tomate,2003916,polpa de tomate guloso,https://www.continente.pt/produto/polpa-de-tomate-guloso-2003916.html,accepted
 polpa de tomate,4092713,polpa de tomate guloso,https://www.continente.pt/produto/polpa-de-tomate-guloso-4092713.html,accepted
+polpa de tomate,2003916,polpa de tomate guloso,https://www.continente.pt/produto/polpa-de-tomate-guloso-2003916.html,accepted
 polpa de tomate,4092714,polpa de tomate guloso,https://www.continente.pt/produto/polpa-de-tomate-guloso-4092714.html,accepted
 polpa de tomate,5818170,polpa tomate passata valfrutta,https://www.continente.pt/produto/polpa-tomate-passata-valfrutta-5818170.html,accepted
